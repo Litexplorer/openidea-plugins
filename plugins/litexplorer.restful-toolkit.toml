@@ -1,5 +1,5 @@
 repository = "https://github.com/Litexplorer/openidea-restfultoolkit"
-suggest = ["pom.xml", "build.gradle", "build.gradle.kts", "requirements.txt", "pyproject.toml", "main.py"]
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts", "requirements.txt", "pyproject.toml"]
 
 [[versions]]
 version = "0.5.4"
